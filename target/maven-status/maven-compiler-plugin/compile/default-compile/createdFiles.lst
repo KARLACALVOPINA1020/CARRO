@@ -1,0 +1,5 @@
+ec\edu\espoch\carro\enumeracion\Color.class
+ec\edu\espoch\carro\enumeracion\TipoAutomovil.class
+ec\edu\espoch\carro\enumeracion\TipoCombustible.class
+ec\edu\espoch\carro\Automovil.class
+ec\edu\espoch\carro\Carro.class
